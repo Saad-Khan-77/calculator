@@ -1,0 +1,63 @@
+html,
+body {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background-color: cadetblue; */
+  border: none;
+}
+.Main {
+  margin: 15% 0;
+  height: 500px;
+  width: 300px;
+  border: none;
+  border-radius: 20px 20px 20px 20px;
+  box-shadow: 5px 6px 52px -5px rgba(0, 0, 0, 0.76);
+  -webkit-box-shadow: 5px 6px 52px -5px rgba(0, 0, 0, 0.76);
+  -moz-box-shadow: 5px 6px 52px -5px rgba(0, 0, 0, 0.76);
+   padding: 15px;
+}
+input {
+  width: 98.7%;
+  height: 50%;
+  border: none;
+  border-radius: 20px 20px 0 0; /* Top corners rounded, bottom corners square */
+  text-align: right;
+  font-size: 40px;
+  outline: none;
+}
+.buttonsList {
+  width: 100%;
+  height: 50%;
+}
+.buttonsList .AllBtn {
+  display: flex;
+}
+
+.buttonsList .AllBtn button {
+  height: 50px;
+  width: 100%;
+  font-size: 18px;
+  font-weight: 600;
+  background-color: rgba(137, 129, 129, 0.144);
+  color: black;
+  border: 1px solid ghostwhite;
+  /* border: none; */
+}
+
+.buttonsList .Row-1 button:first-child{
+  border-radius: 20px 0 0 0 ;
+}
+.buttonsList .Row-1 button:last-child{
+  border-radius: 0 20px 0 0 ;
+}
+
+.buttonsList .Row-5 button:first-child {
+  border-radius: 0 0 0 20px;
+}
+.buttonsList .Row-5 button:last-child {
+  border-radius: 0 0 20px 0;
+}
